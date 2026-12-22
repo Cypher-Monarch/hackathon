@@ -1,0 +1,434 @@
+/* MuseumMate — Ninehound-inspired ink / landscape visual system.
+   Dark-first, quiet surfaces, generous spacing, restrained mineral accents. */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap");
+
+/* Drop the public-domain Electroharmonix WOFF2 at assets/Electroharmonix.woff2.
+   The local() entries also allow an already-installed copy to be used. */
+@font-face {
+    font-family: "Electroharmonix";
+    src: url("https://db.onlinewebfonts.com/t/b55c78f00f199e3c80dc6082b10b84c7.woff2")
+         format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: dark;
+    --mm-bg: #111411;
+    --mm-bg-soft: #151a16;
+    --mm-surface: #1a201b;
+    --mm-surface-raised: #202820;
+    --mm-surface-hover: #293329;
+    --mm-border: #394338;
+    --mm-border-soft: #2a332b;
+    --mm-text: #e8e8d9;
+    --mm-muted: #a5ad9c;
+    --mm-faint: #778273;
+    --mm-gold: #c3a66b;
+    --mm-gold-soft: #8f7950;
+    --mm-jade: #9caf91;
+    --mm-red: #c77c68;
+    --mm-radius: 18px;
+    --mm-font:
+        "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+    --mm-display: "Electroharmonix", var(--mm-font);
+}
+
+html,
+body,
+[class*="css"],
+button,
+input,
+textarea,
+select {
+    font-family: var(--mm-font) !important;
+}
+.stApp {
+    color: var(--mm-text);
+    background:
+        radial-gradient(ellipse at 82% 0%, #39433335 0%, transparent 32%),
+        radial-gradient(ellipse at 8% 18%, #8d744018 0%, transparent 27%),
+        linear-gradient(180deg, #141914 0%, var(--mm-bg) 38rem);
+}
+[data-testid="stHeader"] {
+    background: #111411e8;
+    border-bottom: 1px solid var(--mm-border-soft);
+}
+[data-testid="stToolbar"] {
+    right: 1rem;
+}
+[data-testid="stAppViewContainer"] > .main {
+    background: transparent;
+}
+.block-container {
+    max-width: 1540px;
+    padding: 2.2rem 2.5rem 4rem;
+}
+
+/* Sidebar: a quiet dark navigation rail */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #171d18 0%, #131813 100%);
+    border-right: 1px solid var(--mm-border-soft);
+}
+[data-testid="stSidebar"] > div:first-child {
+    padding: 1.5rem 1.05rem;
+}
+[data-testid="stSidebar"] h2 {
+    color: var(--mm-text);
+    font-family: var(--mm-display) !important;
+    font-size: 1.05rem;
+    font-weight: 400;
+    letter-spacing: 0.015em;
+}
+[data-testid="stSidebar"] [data-testid="stRadio"] > label {
+    color: var(--mm-faint);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 0.28rem;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 0.58rem 0.72rem;
+    color: var(--mm-muted);
+    transition:
+        background 0.16s ease,
+        border-color 0.16s ease;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #252e25;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+    color: #e5d4a8;
+    background: #343323;
+    border-color: #665b3c;
+}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+    color: var(--mm-faint);
+}
+[data-testid="stSidebar"] code {
+    color: #c9c6ae;
+    background: #20271f;
+    border: 1px solid var(--mm-border);
+    border-radius: 8px;
+}
+
+/* Typography — JetBrains Mono for the interface; Electroharmonix only for small display accents. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--mm-text) !important;
+    font-family: var(--mm-font) !important;
+    letter-spacing: -0.075em !important;
+    font-weight: 600 !important;
+}
+h1 {
+    font-size: clamp(1.8rem, 3vw, 2.65rem) !important;
+    line-height: 1.2 !important;
+}
+h2 {
+    font-size: 1.45rem !important;
+}
+h3 {
+    font-size: 1.08rem !important;
+}
+p,
+li,
+label,
+[data-testid="stMarkdownContainer"] {
+    color: inherit;
+}
+[data-testid="stCaptionContainer"],
+.stCaption {
+    color: var(--mm-muted) !important;
+}
+
+/* Editorial hero: mountain contours, ink wash and a restrained seal-like accent. */
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(1.8rem, 4vw, 3.3rem);
+    margin: 0 0 1.45rem;
+    min-height: 218px;
+    border: 1px solid #5b624c;
+    border-radius: 4px 28px 4px 28px;
+    background:
+        radial-gradient(ellipse at 78% 15%, #8d8b6330 0%, transparent 27%),
+        radial-gradient(ellipse at 88% 100%, #9a76522a 0%, transparent 34%),
+        repeating-radial-gradient(
+            ellipse at 90% 115%,
+            transparent 0 23px,
+            #c2b78b0b 24px 25px,
+            transparent 26px 43px
+        ),
+        linear-gradient(112deg, #202a21 0%, #20271f 48%, #2b2a20 100%);
+    box-shadow: 0 18px 50px #0003;
+}
+.hero:before {
+    content: "山";
+    position: absolute;
+    z-index: -1;
+    right: 6%;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #d1c59a0d;
+    font-size: clamp(8rem, 19vw, 16rem);
+    line-height: 1;
+    font-family: serif;
+    pointer-events: none;
+}
+.hero:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(
+        180deg,
+        transparent,
+        var(--mm-gold),
+        transparent
+    );
+}
+.hero-kicker {
+    color: var(--mm-gold);
+    font-family: var(--mm-display) !important;
+    font-size: 0.82rem;
+    letter-spacing: 0.12em;
+    line-height: 1.8;
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+}
+.hero h1 {
+    color: #f0eddd !important;
+    margin: 0 0 0.8rem;
+    max-width: 820px;
+}
+.hero p {
+    color: #b9c0ad;
+    margin: 0;
+    max-width: 760px;
+    font-size: 0.86rem;
+    line-height: 1.9;
+}
+
+/* Metrics and panels */
+.metric-card {
+    min-height: 122px;
+    padding: 1.05rem 1.15rem;
+    background: linear-gradient(145deg, #202820, #1a201b);
+    border: 1px solid var(--mm-border);
+    border-radius: 4px 16px 4px 16px;
+    box-shadow:
+        inset 0 1px #ffffff08,
+        0 8px 25px #0002;
+}
+.metric-label {
+    color: var(--mm-muted);
+    font-size: 0.68rem;
+    letter-spacing: 0.015em;
+}
+.metric-value {
+    color: #e6d4a6;
+    font-size: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.08em;
+    margin-top: 0.65rem;
+}
+.metric-note {
+    color: var(--mm-faint);
+    font-size: 0.65rem;
+    margin-top: 0.22rem;
+}
+.panel {
+    background: var(--mm-surface);
+    border: 1px solid var(--mm-border);
+    border-radius: var(--mm-radius);
+    padding: 1.2rem;
+}
+
+/* Actions and controls */
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stFormSubmitButton"] button {
+    min-height: 2.65rem;
+    border-radius: 4px 13px 4px 13px;
+    border: 1px solid #59624e;
+    background: #293329;
+    color: var(--mm-text);
+    font-weight: 500;
+    padding: 0.45rem 1rem;
+    transition:
+        background 0.15s ease,
+        border-color 0.15s ease,
+        transform 0.15s ease;
+}
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #354235;
+    border-color: var(--mm-jade);
+    color: #f4f0df;
+    transform: translateY(-1px);
+}
+.stButton > button[kind="primary"],
+[data-testid="stFormSubmitButton"] button[kind="primary"] {
+    background: #b49a61;
+    color: #171911;
+    border-color: #b49a61;
+    font-weight: 700;
+}
+.stButton > button[kind="primary"]:hover,
+[data-testid="stFormSubmitButton"] button[kind="primary"]:hover {
+    background: #cbb27a;
+    border-color: #cbb27a;
+    color: #11140f;
+}
+[data-testid="stForm"] {
+    background: #1a201b;
+    border: 1px solid var(--mm-border);
+    border-radius: 4px 18px 4px 18px;
+    padding: 1.15rem;
+}
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input,
+[data-testid="stTimeInput"] input,
+[data-testid="stTextArea"] textarea {
+    background: #202820 !important;
+    color: var(--mm-text) !important;
+    border: 1px solid #465143 !important;
+    border-radius: 4px 10px 4px 10px !important;
+}
+[data-testid="stTextInput"] input:focus,
+[data-testid="stNumberInput"] input:focus,
+[data-testid="stDateInput"] input:focus,
+[data-testid="stTextArea"] textarea:focus {
+    border-color: var(--mm-gold) !important;
+    box-shadow: 0 0 0 1px var(--mm-gold) !important;
+}
+[data-baseweb="select"] > div {
+    background: #202820;
+    border-color: #465143;
+    border-radius: 4px 10px 4px 10px;
+    color: var(--mm-text);
+}
+[data-baseweb="popover"] [role="listbox"],
+[data-baseweb="menu"] {
+    background: #202820;
+    border: 1px solid #465143;
+}
+[data-baseweb="popover"] [role="option"] {
+    color: var(--mm-text);
+}
+[data-baseweb="popover"] [role="option"]:hover {
+    background: #354235;
+}
+
+/* Tabs, data, feedback */
+[data-testid="stTabs"] [role="tablist"] {
+    gap: 0.35rem;
+    border-bottom: 1px solid var(--mm-border);
+}
+[data-testid="stTabs"] button[role="tab"] {
+    border-radius: 4px 10px 0 0;
+    color: var(--mm-muted);
+    padding: 0.65rem 0.9rem;
+}
+[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    color: #e6d4a6;
+    border-bottom: 2px solid var(--mm-gold);
+}
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    border: 1px solid var(--mm-border);
+    border-radius: 4px 14px 4px 14px;
+    overflow: hidden;
+    background: #1a201b;
+}
+[data-testid="stDataFrame"] * {
+    color: #e4e6d8;
+}
+[data-testid="stDataFrame"] [role="columnheader"] {
+    background: #293329;
+    color: #d5c79f;
+}
+[data-testid="stAlert"] {
+    border-radius: 4px 13px 4px 13px;
+    border: 1px solid #59624e;
+    background: #222a22;
+    color: var(--mm-text);
+}
+[data-testid="stExpander"] {
+    border: 1px solid var(--mm-border);
+    border-radius: 4px 14px 4px 14px;
+    background: #1a201b;
+}
+[data-testid="stMetric"] {
+    background: #202820;
+    border: 1px solid var(--mm-border);
+    border-radius: 4px 13px 4px 13px;
+    padding: 0.8rem;
+}
+[data-testid="stMetricLabel"] {
+    color: var(--mm-muted);
+}
+[data-testid="stMetricValue"] {
+    color: var(--mm-text);
+}
+[data-testid="stFileUploader"] section {
+    background: #202820;
+    border: 1px dashed #68745b;
+    border-radius: 4px 14px 4px 14px;
+}
+[data-testid="stFileUploader"] small {
+    color: var(--mm-muted);
+}
+[data-testid="stRadio"] label,
+[data-testid="stCheckbox"] label {
+    color: var(--mm-text);
+}
+[data-testid="stSlider"] [role="slider"] {
+    background: var(--mm-gold);
+}
+[data-testid="stPlotlyChart"],
+[data-testid="stVegaLiteChart"],
+[data-testid="stArrowVegaLiteChart"] {
+    background: #1a201b;
+    border: 1px solid var(--mm-border);
+    border-radius: 4px 14px 4px 14px;
+    padding: 0.35rem;
+}
+hr {
+    border-color: var(--mm-border-soft);
+}
+.stProgress > div > div {
+    background: var(--mm-gold);
+}
+.small-muted {
+    color: var(--mm-muted);
+    font-size: 0.78rem;
+}
+
+@media (max-width: 800px) {
+    .block-container {
+        padding: 1.1rem 1rem 3rem;
+    }
+    .hero {
+        padding: 1.45rem;
+        min-height: 0;
+    }
+    .hero:before {
+        right: 2%;
+        font-size: 8rem;
+    }
+}
