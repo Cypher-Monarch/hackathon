@@ -1,0 +1,10 @@
+id,name,category,period,origin,acquisition_date,status,copies
+ITM001,Chola Bronze Nataraja,Sculpture,Chola Dynasty,"Tamil Nadu, India",1987-04-18,Displayed,1
+ITM002,Mughal Miniature - Garden Court,Painting,Mughal,"Rajasthan, India",1994-09-12,Displayed,1
+ITM003,Indus Valley Painted Vessel,Pottery,Harappan,"Gujarat, India",1978-02-06,Displayed,1
+ITM004,Palm-leaf Manuscript,Manuscript,Medieval,"Kerala, India",2001-11-23,Displayed,1
+ITM005,Hoysala Temple Fragment,Sculpture,Hoysala,"Karnataka, India",1991-07-30,Under Conservation,1
+ITM006,Colonial-era Survey Map,Cartography,19th Century,"Mysore, India",2010-01-14,Available,2
+ITM007,Brass Astrolabe,Scientific Instrument,18th Century,"Jaipur, India",2005-06-09,Displayed,1
+ITM008,Bidriware Huqqa Base,Decorative Art,Deccan Sultanate,"Bidar, Karnataka, India",1999-03-17,Displayed,1
+ITM009,Early Photographic Plate,Photography,Early 20th Century,"Bengaluru, India",2016-08-02,Available,1

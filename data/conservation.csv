@@ -1,0 +1,5 @@
+id,item_id,inspection_date,condition,required_action,next_inspection_date
+CON001,ITM005,2026-11-20,Stable; minor surface flaking,Complete surface consolidation and monitor humidity,2026-12-28
+CON002,ITM001,2026-09-15,Good,Routine visual inspection,2027-01-10
+CON003,ITM004,2026-12-01,Fragile; edges show wear,Check storage humidity and inspect binding,2026-12-24
+CON004,ITM003,2026-08-10,Good; small old repair visible,Photographic condition check,2027-02-15

@@ -1,0 +1,471 @@
+{
+  "items": {
+    "ITM001": {
+      "name": "Chola Bronze Nataraja",
+      "category": "Sculpture",
+      "period": "Chola Dynasty",
+      "origin": "Tamil Nadu, India",
+      "acquisition_date": "1987-04-18",
+      "status": "Displayed",
+      "copies": 1
+    },
+    "ITM002": {
+      "name": "Mughal Miniature - Garden Court",
+      "category": "Painting",
+      "period": "Mughal",
+      "origin": "Rajasthan, India",
+      "acquisition_date": "1994-09-12",
+      "status": "Displayed",
+      "copies": 1
+    },
+    "ITM003": {
+      "name": "Indus Valley Painted Vessel",
+      "category": "Pottery",
+      "period": "Harappan",
+      "origin": "Gujarat, India",
+      "acquisition_date": "1978-02-06",
+      "status": "Displayed",
+      "copies": 1
+    },
+    "ITM004": {
+      "name": "Palm-leaf Manuscript",
+      "category": "Manuscript",
+      "period": "Medieval",
+      "origin": "Kerala, India",
+      "acquisition_date": "2001-11-23",
+      "status": "Displayed",
+      "copies": 1
+    },
+    "ITM005": {
+      "name": "Hoysala Temple Fragment",
+      "category": "Sculpture",
+      "period": "Hoysala",
+      "origin": "Karnataka, India",
+      "acquisition_date": "1991-07-30",
+      "status": "Under Conservation",
+      "copies": 1
+    },
+    "ITM006": {
+      "name": "Colonial-era Survey Map",
+      "category": "Cartography",
+      "period": "19th Century",
+      "origin": "Mysore, India",
+      "acquisition_date": "2010-01-14",
+      "status": "Available",
+      "copies": 2
+    },
+    "ITM007": {
+      "name": "Brass Astrolabe",
+      "category": "Scientific Instrument",
+      "period": "18th Century",
+      "origin": "Jaipur, India",
+      "acquisition_date": "2005-06-09",
+      "status": "Displayed",
+      "copies": 1
+    },
+    "ITM008": {
+      "name": "Bidriware Huqqa Base",
+      "category": "Decorative Art",
+      "period": "Deccan Sultanate",
+      "origin": "Bidar, Karnataka, India",
+      "acquisition_date": "1999-03-17",
+      "status": "Displayed",
+      "copies": 1
+    },
+    "ITM009": {
+      "name": "Early Photographic Plate",
+      "category": "Photography",
+      "period": "Early 20th Century",
+      "origin": "Bengaluru, India",
+      "acquisition_date": "2016-08-02",
+      "status": "Available",
+      "copies": 1
+    }
+  },
+  "galleries": {
+    "GAL001": {
+      "name": "Origins of Civilisation",
+      "floor": "Ground Floor",
+      "capacity": 80,
+      "theme": "Ancient India"
+    },
+    "GAL002": {
+      "name": "Courts and Kingdoms",
+      "floor": "First Floor",
+      "capacity": 60,
+      "theme": "Medieval Art and Architecture"
+    },
+    "GAL003": {
+      "name": "Science and Navigation",
+      "floor": "First Floor",
+      "capacity": 45,
+      "theme": "Traditional Scientific Instruments"
+    },
+    "GAL004": {
+      "name": "Stories in Manuscript",
+      "floor": "Second Floor",
+      "capacity": 35,
+      "theme": "Written and Visual Heritage"
+    }
+  },
+  "exhibitions": {
+    "EXH001": {
+      "title": "Living Traditions of the Deccan",
+      "theme": "Deccan material culture",
+      "start_date": "2026-10-01",
+      "end_date": "2027-02-28",
+      "entry_fee": 80.0
+    },
+    "EXH002": {
+      "title": "Trade Routes and Early Civilisations",
+      "theme": "Archaeology and trade",
+      "start_date": "2026-06-01",
+      "end_date": "2026-11-30",
+      "entry_fee": 60.0
+    },
+    "EXH003": {
+      "title": "Mapping the Indian Sky",
+      "theme": "Astronomy and navigation",
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31",
+      "entry_fee": 100.0
+    }
+  },
+  "placements": {
+    "PLC001": {
+      "item_id": "ITM001",
+      "gallery_id": "GAL002",
+      "start_date": "2026-10-01",
+      "end_date": "2027-02-28"
+    },
+    "PLC002": {
+      "item_id": "ITM002",
+      "gallery_id": "GAL002",
+      "start_date": "2026-10-01",
+      "end_date": "2027-02-28"
+    },
+    "PLC003": {
+      "item_id": "ITM003",
+      "gallery_id": "GAL001",
+      "start_date": "2026-06-01",
+      "end_date": "2027-02-28"
+    },
+    "PLC004": {
+      "item_id": "ITM004",
+      "gallery_id": "GAL004",
+      "start_date": "2026-10-15",
+      "end_date": "2027-02-28"
+    },
+    "PLC005": {
+      "item_id": "ITM007",
+      "gallery_id": "GAL003",
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31"
+    },
+    "PLC006": {
+      "item_id": "ITM008",
+      "gallery_id": "GAL002",
+      "start_date": "2026-10-01",
+      "end_date": "2027-02-28"
+    },
+    "PLC007": {
+      "item_id": "ITM006",
+      "gallery_id": "GAL003",
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31"
+    },
+    "PLC008": {
+      "item_id": "ITM009",
+      "gallery_id": "GAL001",
+      "start_date": "2026-12-01",
+      "end_date": "2027-03-31"
+    }
+  },
+  "conservation": {
+    "CON001": {
+      "item_id": "ITM005",
+      "inspection_date": "2026-11-20",
+      "condition": "Stable; minor surface flaking",
+      "required_action": "Complete surface consolidation and monitor humidity",
+      "next_inspection_date": "2026-12-28"
+    },
+    "CON002": {
+      "item_id": "ITM001",
+      "inspection_date": "2026-09-15",
+      "condition": "Good",
+      "required_action": "Routine visual inspection",
+      "next_inspection_date": "2027-01-10"
+    },
+    "CON003": {
+      "item_id": "ITM004",
+      "inspection_date": "2026-12-01",
+      "condition": "Fragile; edges show wear",
+      "required_action": "Check storage humidity and inspect binding",
+      "next_inspection_date": "2026-12-24"
+    },
+    "CON004": {
+      "item_id": "ITM003",
+      "inspection_date": "2026-08-10",
+      "condition": "Good; small old repair visible",
+      "required_action": "Photographic condition check",
+      "next_inspection_date": "2027-02-15"
+    }
+  },
+  "visitors": {
+    "VIS001": {
+      "name": "Aarav Mehta",
+      "contact": "9000001001",
+      "category": "Adult",
+      "visit_date": "2026-12-20"
+    },
+    "VIS002": {
+      "name": "Diya Nair",
+      "contact": "9000001002",
+      "category": "Student",
+      "visit_date": "2026-12-20"
+    },
+    "VIS003": {
+      "name": "Kabir Rao",
+      "contact": "9000001003",
+      "category": "Adult",
+      "visit_date": "2026-12-21"
+    },
+    "VIS004": {
+      "name": "Ananya Iyer",
+      "contact": "9000001004",
+      "category": "Student",
+      "visit_date": "2026-12-21"
+    },
+    "VIS005": {
+      "name": "Rohan Das",
+      "contact": "9000001005",
+      "category": "Child",
+      "visit_date": "2026-12-21"
+    },
+    "VIS006": {
+      "name": "Meera Kulkarni",
+      "contact": "9000001006",
+      "category": "Adult",
+      "visit_date": "2026-12-22"
+    },
+    "VIS007": {
+      "name": "Ishaan Sen",
+      "contact": "9000001007",
+      "category": "Student",
+      "visit_date": "2026-12-22"
+    },
+    "VIS008": {
+      "name": "Tara Menon",
+      "contact": "9000001008",
+      "category": "Adult",
+      "visit_date": "2026-11-15"
+    },
+    "VIS009": {
+      "name": "Neil Fernandes",
+      "contact": "9000001009",
+      "category": "Adult",
+      "visit_date": "2026-10-09"
+    },
+    "VIS010": {
+      "name": "Sana Khan",
+      "contact": "9000001010",
+      "category": "Student",
+      "visit_date": "2026-09-18"
+    },
+    "VIS011": {
+      "name": "Museum Studies Club",
+      "contact": "9000001011",
+      "category": "Group",
+      "visit_date": "2026-12-18"
+    },
+    "VIS012": {
+      "name": "Vikram Hegde",
+      "contact": "9000001012",
+      "category": "Adult",
+      "visit_date": "2026-12-19"
+    }
+  },
+  "tickets": {
+    "TKT001": {
+      "visitor_id": "VIS001",
+      "exhibition_id": "EXH001",
+      "ticket_type": "Adult",
+      "quantity": 1,
+      "price": 280.0,
+      "status": "Attended"
+    },
+    "TKT002": {
+      "visitor_id": "VIS002",
+      "exhibition_id": "EXH001",
+      "ticket_type": "Student",
+      "quantity": 1,
+      "price": 180.0,
+      "status": "Attended"
+    },
+    "TKT003": {
+      "visitor_id": "VIS003",
+      "exhibition_id": "EXH003",
+      "ticket_type": "Adult",
+      "quantity": 1,
+      "price": 300.0,
+      "status": "Attended"
+    },
+    "TKT004": {
+      "visitor_id": "VIS004",
+      "exhibition_id": "EXH003",
+      "ticket_type": "Student",
+      "quantity": 1,
+      "price": 200.0,
+      "status": "Attended"
+    },
+    "TKT005": {
+      "visitor_id": "VIS005",
+      "exhibition_id": "EXH001",
+      "ticket_type": "Child",
+      "quantity": 1,
+      "price": 130.0,
+      "status": "Attended"
+    },
+    "TKT006": {
+      "visitor_id": "VIS006",
+      "exhibition_id": "EXH003",
+      "ticket_type": "Adult",
+      "quantity": 1,
+      "price": 300.0,
+      "status": "Booked"
+    },
+    "TKT007": {
+      "visitor_id": "VIS007",
+      "exhibition_id": "EXH001",
+      "ticket_type": "Student",
+      "quantity": 1,
+      "price": 180.0,
+      "status": "Cancelled"
+    },
+    "TKT008": {
+      "visitor_id": "VIS008",
+      "exhibition_id": "EXH002",
+      "ticket_type": "Adult",
+      "quantity": 1,
+      "price": 260.0,
+      "status": "Attended"
+    },
+    "TKT009": {
+      "visitor_id": "VIS009",
+      "exhibition_id": "EXH002",
+      "ticket_type": "Adult",
+      "quantity": 1,
+      "price": 260.0,
+      "status": "Attended"
+    },
+    "TKT010": {
+      "visitor_id": "VIS010",
+      "exhibition_id": "EXH002",
+      "ticket_type": "Student",
+      "quantity": 1,
+      "price": 160.0,
+      "status": "Attended"
+    },
+    "TKT011": {
+      "visitor_id": "VIS011",
+      "exhibition_id": "EXH001",
+      "ticket_type": "Group",
+      "quantity": 8,
+      "price": 544.0,
+      "status": "Attended"
+    },
+    "TKT012": {
+      "visitor_id": "VIS012",
+      "exhibition_id": "EXH001",
+      "ticket_type": "Adult",
+      "quantity": 1,
+      "price": 280.0,
+      "status": "Missed"
+    }
+  },
+  "tours": {
+    "TOUR001": {
+      "guide_name": "Kavya Srinivasan",
+      "gallery_list": [
+        "GAL001",
+        "GAL002"
+      ],
+      "date": "2026-12-23",
+      "time": "10:00",
+      "max_group_size": 20
+    },
+    "TOUR002": {
+      "guide_name": "Arjun Bhat",
+      "gallery_list": [
+        "GAL003"
+      ],
+      "date": "2026-12-23",
+      "time": "14:30",
+      "max_group_size": 12
+    },
+    "TOUR003": {
+      "guide_name": "Nisha Thomas",
+      "gallery_list": [
+        "GAL002",
+        "GAL004"
+      ],
+      "date": "2026-12-24",
+      "time": "11:00",
+      "max_group_size": 15
+    },
+    "TOUR004": {
+      "guide_name": "Devika Rao",
+      "gallery_list": [
+        "GAL001",
+        "GAL003"
+      ],
+      "date": "2026-12-26",
+      "time": "16:00",
+      "max_group_size": 10
+    }
+  },
+  "tour_bookings": {
+    "TBK001": {
+      "tour_id": "TOUR001",
+      "visitor_id": "VIS001",
+      "participants": 4,
+      "status": "Booked"
+    },
+    "TBK002": {
+      "tour_id": "TOUR001",
+      "visitor_id": "VIS002",
+      "participants": 6,
+      "status": "Booked"
+    },
+    "TBK003": {
+      "tour_id": "TOUR001",
+      "visitor_id": "VIS003",
+      "participants": 5,
+      "status": "Attended"
+    },
+    "TBK004": {
+      "tour_id": "TOUR002",
+      "visitor_id": "VIS004",
+      "participants": 8,
+      "status": "Booked"
+    },
+    "TBK005": {
+      "tour_id": "TOUR002",
+      "visitor_id": "VIS005",
+      "participants": 2,
+      "status": "Cancelled"
+    },
+    "TBK006": {
+      "tour_id": "TOUR003",
+      "visitor_id": "VIS011",
+      "participants": 10,
+      "status": "Booked"
+    },
+    "TBK007": {
+      "tour_id": "TOUR004",
+      "visitor_id": "VIS006",
+      "participants": 3,
+      "status": "Missed"
+    }
+  }
+}

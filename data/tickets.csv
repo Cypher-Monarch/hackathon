@@ -1,0 +1,13 @@
+id,visitor_id,exhibition_id,ticket_type,quantity,price,status
+TKT001,VIS001,EXH001,Adult,1,280.0,Attended
+TKT002,VIS002,EXH001,Student,1,180.0,Attended
+TKT003,VIS003,EXH003,Adult,1,300.0,Attended
+TKT004,VIS004,EXH003,Student,1,200.0,Attended
+TKT005,VIS005,EXH001,Child,1,130.0,Attended
+TKT006,VIS006,EXH003,Adult,1,300.0,Booked
+TKT007,VIS007,EXH001,Student,1,180.0,Cancelled
+TKT008,VIS008,EXH002,Adult,1,260.0,Attended
+TKT009,VIS009,EXH002,Adult,1,260.0,Attended
+TKT010,VIS010,EXH002,Student,1,160.0,Attended
+TKT011,VIS011,EXH001,Group,8,544.0,Attended
+TKT012,VIS012,EXH001,Adult,1,280.0,Missed

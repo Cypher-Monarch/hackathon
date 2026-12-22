@@ -1,0 +1,5 @@
+id,guide_name,gallery_list,date,time,max_group_size
+TOUR001,Kavya Srinivasan,"[""GAL001"", ""GAL002""]",2026-12-23,10:00,20
+TOUR002,Arjun Bhat,"[""GAL003""]",2026-12-23,14:30,12
+TOUR003,Nisha Thomas,"[""GAL002"", ""GAL004""]",2026-12-24,11:00,15
+TOUR004,Devika Rao,"[""GAL001"", ""GAL003""]",2026-12-26,16:00,10
