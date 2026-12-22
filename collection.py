@@ -123,7 +123,9 @@ def delete_record(db, table):
 
 def manage_basic(db, table, add_func, fields):
     while True:
-        print(f"\n{table.upper()}: 1 Add  2 List  3 Search  4 Update  5 Delete  0 Back")
+        print(
+            f"\n{table.capitalize()}:\n1. Add\n2. List\n3. Search\n4. Update\n5. Delete\n0. Back"
+        )
         choice = input("Choice: ").strip()
         try:
             if choice == "1":
@@ -186,7 +188,7 @@ def collection_menu(db):
             show_records(db["placements"])
         elif c == "6":
             while True:
-                print("1 Add  2 List  3 Delete  0 Back")
+                print("1. Add\n2. List\n3. Delete\n0. Back")
                 x = input("Choice: ").strip()
                 try:
                     if x == "1":
